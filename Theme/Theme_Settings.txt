@@ -1,0 +1,12 @@
+"""Color Palette"""
+MainBackgroundColor = #060914
+MainTextColor = #ffffff
+AccentColor = #0b1634
+
+ButtonColor = #15295f
+ButtonSelectColor = #2D5DDF
+
+"""Sizing"""
+UI_Size = 2
+MainFontSize = 12
+ButtonFontSize = 15
