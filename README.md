@@ -55,9 +55,3 @@ custom presets for streamlining specific or tedious texture editing
 the option to use a folder containing a plethora of images and properly outputting edited images into an output folder
 
 depending on if donations become a thing for the project, i may make TEdit as a plugin for some game engines like Unreal and Unity. perhaps some custom engines as well :)
-
-
-reminder:
-Delete this command before distribution or u stupid, scrap >:( - scrap
-& "C:\Users\FunKo\AppData\Local\Programs\Python\Python313\python.exe" -m PyInstaller --onefile --clean --noconfirm --name TEdit --collect-all PyQt5 --collect-all PIL main.py
-
