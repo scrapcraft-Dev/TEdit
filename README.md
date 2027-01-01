@@ -29,6 +29,7 @@ working image previews that update when changes are made in the settings
 
 UNADDED INTENSITY - Simple color channel swapping or more detailed channel manipulation like: inverting any color channel, setting the intensity of any channel, exporting any channel as an image, using a color channel from a different image entirely.
 
+Customizability, in the folder path, there is a folder called "Theme" inside is a txt file with change able hex codes and fonts sizes, i suggest using an online hex code picker to preview and copy the colors.
 
 Planned Features:
 
@@ -49,6 +50,8 @@ the ability to rotate or mirror any color channel
 Potential Features in the Future:
 
 Mass image importing, exporting, renaming
+
+a built-in menu for customizing the color theme, maybe adding theme presets and stuff like that.
 
 custom presets for streamlining specific or tedious texture editing
 
