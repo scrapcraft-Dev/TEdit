@@ -1,6 +1,6 @@
 # TEdit - A Tool made for editing images and textures.
 
-This is a simple tool built in python, meant for modifying texture assets for Video Game Development or general image manipulation.
+This is a simple tool built in python (Compiled which is why it says TeX and HTML), meant for modifying texture assets for Video Game Development or general image manipulation.
 
 Currently supported import File Formats:
 
